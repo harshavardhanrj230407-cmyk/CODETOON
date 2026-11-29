@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  --color-codetoon-bg: #0a0e1a;
+  --color-codetoon-panel: #121829;
+  --color-codetoon-panel-elevated: #1a2236;
+  --color-codetoon-line: #263049;
+  --color-codetoon-text: #e8ecf6;
+  --color-codetoon-muted: #b4bed4;
+  --color-codetoon-cyan: #3dd9c5;
+  --color-codetoon-amber: #ffb547;
+  --color-codetoon-violet: #b3a9ff;
+  --color-codetoon-coral: #ff6b6b;
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0e1a;
+  color: #e8ecf6;
+  font-family: "Inter", system-ui, sans-serif;
+  min-height: 100vh;
+}
